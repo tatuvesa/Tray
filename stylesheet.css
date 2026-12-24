@@ -1,0 +1,35 @@
+.tray-panel {
+    -minimum-hpadding: 0px;
+    -natural-hpadding: 2px;
+}
+.tray-toggle, .tray-icon {
+    border-radius: 8px;
+}
+.tray-toggle {
+    width: 24px;
+}
+.tray-cell {
+    border-radius: 10px;
+}
+.tray-toggle:hover, .tray-icon:hover, .tray-cell:hover,
+.tray-toggle:focus, .tray-icon:focus, .tray-cell:focus {
+    background-color: rgba(128, 128, 128, 0.30);
+}
+.tray-toggle:active, .tray-icon:active, .tray-cell:active {
+    background-color: rgba(128, 128, 128, 0.48);
+}
+.tray-attention {
+    background-color: rgba(255, 184, 77, 0.22);
+}
+.tray-grid-row {
+    padding: 2px 12px;
+    spacing: 0;
+}
+.tray-tooltip {
+    border-radius: 8px;
+    background-color: rgba(32, 32, 32, 0.96);
+    color: white;
+    padding: 5px 10px;
+    max-width: 290px;
+    font-size: 0.9em;
+}

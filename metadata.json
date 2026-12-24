@@ -1,0 +1,7 @@
+{
+  "uuid": "tray@tatuvesa.github.io",
+  "name": "Tray",
+  "description": "Group application indicators into an expandable panel strip or a popup grid.",
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.tray"
+}

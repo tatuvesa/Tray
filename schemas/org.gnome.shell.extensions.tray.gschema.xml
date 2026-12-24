@@ -1,0 +1,22 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.tray" path="/org/gnome/shell/extensions/tray/">
+    <key name="layout" type="s">
+      <choices><choice value="horizontal"/><choice value="popup"/></choices>
+      <default>'horizontal'</default>
+    </key>
+    <key name="icon-size" type="i"><range min="12" max="24"/><default>16</default></key>
+    <key name="spacing" type="i"><range min="2" max="20"/><default>8</default></key>
+    <key name="columns" type="i"><range min="2" max="8"/><default>4</default></key>
+    <key name="match-bar-color" type="b">
+      <default>false</default>
+      <summary>Use the top bar background for the popup grid</summary>
+    </key>
+    <key name="popup-color" type="s">
+      <default>''</default>
+      <summary>Popup grid background in #RRGGBB format, or empty to follow the theme</summary>
+    </key>
+    <key name="expanded" type="b"><default>true</default></key>
+    <key name="show-passive" type="b"><default>false</default></key>
+    <key name="hide-empty" type="b"><default>true</default></key>
+  </schema>
+</schemalist>
