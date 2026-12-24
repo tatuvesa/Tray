@@ -18,22 +18,14 @@ Use GNOME Shell 51. From the repository root, install the built archive with
 gnome-extensions install dist/tray@tatuvesa.github.io.shell-extension.zip
 ```
 
-Sign out and back in so GNOME Shell discovers the extension. Turn off other tray providers before enabling Tray. If you use AppIndicator, the commands are
+Sign out and back in so GNOME Shell discovers the extension. Then enable Tray and open its settings.
 
 ```sh
-gnome-extensions disable appindicatorsupport@rgcjonas.gmail.com
 gnome-extensions enable tray@tatuvesa.github.io
 gnome-extensions prefs tray@tatuvesa.github.io
 ```
 
-Tray waits if another application owns the watcher service. A warning icon explains the conflict. If an app misses the switch, restart that app so it registers again. With no visible apps the arrow hides by default.
-
-To switch back to AppIndicator, run
-
-```sh
-gnome-extensions disable tray@tatuvesa.github.io
-gnome-extensions enable appindicatorsupport@rgcjonas.gmail.com
-```
+By default, Tray hides the arrow when there are no visible icons.
 
 ## Build and test
 
@@ -48,4 +40,4 @@ This compiles TypeScript, validates schemas, packages the ZIP in `dist/`, and te
 
 ## Compatibility
 
-This build handles StatusNotifierItem and AppIndicator clients using the KDE watcher interface and common D-Bus menus. It leaves GNOME Shell extension buttons and Quick Settings alone. Legacy XEmbed icons are unsupported. Menus are loaded on opening, so changes while a menu is open or submenus populated on demand may require reopening it.
+This build handles StatusNotifierItem clients using the KDE watcher interface and common D-Bus menus. It leaves GNOME Shell extension buttons and Quick Settings alone. Legacy XEmbed icons are unsupported. Menus are loaded on opening, so changes while a menu is open or submenus populated on demand may require reopening it.
